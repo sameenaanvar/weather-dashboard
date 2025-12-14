@@ -6,11 +6,7 @@ function Loginpage() {
     const [username,setusername] = useState(null);
     const [password,setpassword] = useState(null);
     const login = () => {
-      if(username =='sami' && password == 'sami'){
         navigate("/homepage")
-      }else{
-        alert("invalid username and password");
-      }
     }
     const Sign = () =>{
       navigate("/signup")
